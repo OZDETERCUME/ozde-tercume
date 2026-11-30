@@ -582,6 +582,214 @@
    aria-label="WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
 </a>
+<!-- OZDE TERCUME - TEKLIF AL BUTONU VE FORMU -->
 
+<style>
+#ozde-teklif-btn {
+  position: fixed;
+  right: 25px;
+  bottom: 205px;
+  z-index: 9998;
+  background: #b77942;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 21px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,.2);
+}
+
+#ozde-teklif-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(0,0,0,.65);
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+
+#ozde-teklif-modal .ozde-form-kutu {
+  width: 100%;
+  max-width: 430px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  background: #fff;
+  color: #333;
+  padding: 24px;
+  border-radius: 15px;
+}
+
+#ozde-teklif-modal h2 {
+  color: #a96d38;
+  margin-top: 5px;
+}
+
+#ozde-teklif-modal label {
+  display: block;
+  font-weight: 600;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+#ozde-teklif-modal input,
+#ozde-teklif-modal select,
+#ozde-teklif-modal textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  background: #fff;
+}
+
+#ozde-teklif-modal .ozde-gonder {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #20a65a;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#ozde-teklif-modal .ozde-kapat {
+  float: right;
+  border: none;
+  background: none;
+  color: #555;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media(max-width:600px) {
+  #ozde-teklif-btn {
+    right: 15px;
+    bottom: 205px;
+  }
+}
+</style>
+
+<button id="ozde-teklif-btn"
+        type="button"
+        onclick="ozdeTeklifAc()">
+  ✨ TEKLİF AL
+</button>
+
+<div id="ozde-teklif-modal"
+     onclick="if(event.target===this) ozdeTeklifKapat()">
+
+  <div class="ozde-form-kutu">
+
+    <button type="button"
+            class="ozde-kapat"
+            onclick="ozdeTeklifKapat()">×</button>
+
+    <h2>Teklif Al</h2>
+
+    <p>Özde Tercüme'ye hoş geldiniz.
+    Size özel fiyat teklifimizi hazırlayalım.</p>
+
+    <form id="ozde-teklif-form"
+          onsubmit="ozdeTeklifGonder(event)">
+
+      <label>Adınız Soyadınız</label>
+      <input type="text"
+             id="ozde-ad"
+             placeholder="Adınız ve soyadınız"
+             required>
+
+      <label>Telefon Numaranız</label>
+      <input type="tel"
+             id="ozde-telefon"
+             placeholder="Telefon numaranız"
+             required>
+
+      <label>Tercüme Dili</label>
+      <select id="ozde-dil" required>
+        <option value="">Dil seçiniz</option>
+        <option>Türkçe</option>
+        <option>İngilizce</option>
+        <option>Arapça</option>
+        <option>Fransızca</option>
+        <option>Almanca</option>
+        <option>Rusça</option>
+        <option>Diğer</option>
+      </select>
+
+      <label>Belge Türü</label>
+      <input type="text"
+             id="ozde-belge"
+             placeholder="Diploma, pasaport, nüfus kayıt örneği..."
+             required>
+
+      <label>Sayfa Sayısı</label>
+      <input type="number"
+             id="ozde-sayfa"
+             min="1"
+             placeholder="Sayfa sayısı">
+
+      <label>Açıklama</label>
+      <textarea id="ozde-aciklama"
+                rows="3"
+                placeholder="Eklemek istediğiniz bilgiler..."></textarea>
+
+      <button type="submit" class="ozde-gonder">
+        WhatsApp'tan Teklif Gönder
+      </button>
+
+    </form>
+  </div>
+</div>
+
+<script>
+function ozdeTeklifAc() {
+  document.getElementById("ozde-teklif-modal")
+    .style.display = "flex";
+}
+
+function ozdeTeklifKapat() {
+  document.getElementById("ozde-teklif-modal")
+    .style.display = "none";
+}
+
+function ozdeTeklifGonder(event) {
+  event.preventDefault();
+
+  var ad = document.getElementById("ozde-ad").value.trim();
+  var telefon = document.getElementById("ozde-telefon").value.trim();
+  var dil = document.getElementById("ozde-dil").value;
+  var belge = document.getElementById("ozde-belge").value.trim();
+  var sayfa = document.getElementById("ozde-sayfa").value || "Belirtilmedi";
+  var aciklama = document.getElementById("ozde-aciklama").value.trim() || "Yok";
+
+  var mesaj =
+    "MERHABA ÖZDE TERCÜME, TEKLİF TALEBİM VAR.\n\n" +
+    "Ad Soyad: " + ad + "\n" +
+    "Telefon: " + telefon + "\n" +
+    "Tercüme Dili: " + dil + "\n" +
+    "Belge Türü: " + belge + "\n" +
+    "Sayfa Sayısı: " + sayfa + "\n" +
+    "Açıklama: " + aciklama;
+
+  var whatsappLink =
+    "https://wa.me/905307759877?text=" +
+    encodeURIComponent(mesaj);
+
+  window.open(whatsappLink, "_blank");
+}
+</script>
+
+<!-- TEKLİF AL KODU SONU -->
 </body>
 </html>
