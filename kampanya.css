@@ -1,0 +1,117 @@
+/* OZDE TERCUME - YIL SONU KAMPANYASI */
+
+#ozde-yilsonu-kampanya {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 28px 18px;
+  margin: 0 auto 25px;
+  color: #ffffff;
+  text-align: center;
+  background: linear-gradient(135deg, #102d46, #17658a);
+  border-radius: 0 0 18px 18px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 5px 18px rgba(0,0,0,.16);
+}
+
+#ozde-yilsonu-kampanya .ozde-kampanya-etiket {
+  display: inline-block;
+  padding: 8px 16px;
+  margin-bottom: 14px;
+  background: #d7a943;
+  color: #102d46;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+#ozde-yilsonu-kampanya h2 {
+  margin: 5px 0 10px;
+  color: #ffffff;
+  font-size: clamp(23px, 4vw, 38px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+#ozde-yilsonu-kampanya .ozde-indirim {
+  display: block;
+  margin: 8px 0;
+  color: #ffd66b;
+  font-size: clamp(48px, 9vw, 76px);
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+#ozde-yilsonu-kampanya .ozde-aciklama {
+  margin: 14px auto;
+  max-width: 700px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+#ozde-yilsonu-kampanya .ozde-tarih {
+  display: inline-block;
+  margin: 12px 0;
+  padding: 10px 18px;
+  border: 1px solid #ffd66b;
+  border-radius: 8px;
+  color: #ffd66b;
+  font-weight: bold;
+}
+
+#ozde-yilsonu-kampanya .ozde-sart {
+  margin: 12px auto;
+  max-width: 760px;
+  color: #e4edf4;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+#ozde-yilsonu-kampanya .ozde-iletisim {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+#ozde-yilsonu-kampanya .ozde-iletisim a {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #ffffff;
+  color: #123d59;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+#ozde-yilsonu-kampanya .ozde-iletisim a:hover {
+  background: #ffd66b;
+}
+
+#ozde-yilsonu-kampanya .ozde-web {
+  display: block;
+  margin-top: 17px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  #ozde-yilsonu-kampanya {
+    padding: 24px 13px;
+    border-radius: 0 0 12px 12px;
+  }
+
+  #ozde-yilsonu-kampanya .ozde-aciklama {
+    font-size: 15px;
+  }
+
+  #ozde-yilsonu-kampanya .ozde-iletisim {
+    flex-direction: column;
+  }
+
+  #ozde-yilsonu-kampanya .ozde-iletisim a {
+    width: auto;
+  }
+}
