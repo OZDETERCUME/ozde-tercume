@@ -1,0 +1,75 @@
+#ozde-hareketli-reklam {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 35px 20px;
+  margin: 15px auto;
+  color: white;
+  background: linear-gradient(120deg,#071b3b,#075b91,#102d46);
+  border-radius: 18px;
+  font-family: Arial,sans-serif;
+  text-align: center;
+}
+
+.ozde-dunya {
+  width: 190px;
+  height: 190px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: url("https://upload.wikimedia.org/wikipedia/commons/8/83/Equirectangular_projection_SW.jpg") center/cover;
+  box-shadow: 0 0 25px #42c8ff, 0 0 55px #d7a943;
+  animation: ozde-don 18s linear infinite;
+}
+
+@keyframes ozde-don {
+  from { background-position: 0 center; }
+  to { background-position: 200% center; }
+}
+
+.ozde-reklam-yazi h2 {
+  color: #ffd45c;
+  font-size: clamp(24px,4vw,38px);
+  margin: 8px;
+  animation: ozde-parla 2s ease-in-out infinite alternate;
+}
+
+@keyframes ozde-parla {
+  from { text-shadow: 0 0 4px #ffd45c; }
+  to { text-shadow: 0 0 20px #ffd45c; }
+}
+
+.ozde-reklam-yazi p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.ozde-diller {
+  color: #ffd45c;
+  font-weight: bold;
+  line-height: 2;
+}
+
+.ozde-ziyaret {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 13px 22px;
+  background: #ffd45c;
+  color: #102d46;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media(max-width:650px) {
+  #ozde-hareketli-reklam {
+    flex-direction: column;
+    padding: 25px 12px;
+  }
+  .ozde-dunya {
+    width: 145px;
+    height: 145px;
+  }
+}
