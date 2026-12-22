@@ -2,6 +2,7 @@
 <html lang="tr">
 <link rel="stylesheet" href="kampanya.css">
 <link rel="stylesheet" href="hareketli-reklam.css">
+<link rel="stylesheet" href="belge-rehberi.css">
 <head>
 <script type="application/ld+json">
 {
@@ -818,6 +819,97 @@ function ozdeTeklifGonder(event) {
     <p>VE DAHA FAZLA DİL...</p>
   </div>
 </section>
+  <!-- ÖZDE TERCÜME İHTİYAÇ TESTİ -->
+<section id="ozde-ihtiyac">
+  <h2 class="ozde-arac-baslik">TERCÜME İHTİYACINIZI BELİRLEYİN</h2>
+  <p class="ozde-arac-aciklama">
+    Belgenizi ve kullanım amacınızı seçin. Size yardımcı olalım!
+  </p>
+
+  <div class="ozde-arac-alan">
+    <label for="ozde-belge">Hangi belgeniz var?</label>
+    <select id="ozde-belge">
+      <option>Pasaport / Kimlik</option>
+      <option>Diploma / Transkript</option>
+      <option>Doğum belgesi</option>
+      <option>Bekârlık belgesi</option>
+      <option>Adli sicil belgesi</option>
+      <option>Mahkeme kararı</option>
+      <option>Diğer belge</option>
+    </select>
+
+    <label for="ozde-dil">Hangi dilde tercüme gerekiyor?</label>
+    <select id="ozde-dil">
+      <option>Arapça</option>
+      <option>İngilizce</option>
+      <option>Almanca</option>
+      <option>Fransızca</option>
+      <option>Farsça</option>
+      <option>Rusça</option>
+      <option>İspanyolca</option>
+      <option>Bulgarca</option>
+      <option>Diğer dil</option>
+    </select>
+
+    <label for="ozde-amac">Belgeyi nerede kullanacaksınız?</label>
+    <select id="ozde-amac">
+      <option>Türkiye'de resmî işlem</option>
+      <option>Yurt dışında resmî işlem</option>
+      <option>Evlilik işlemleri</option>
+      <option>Vatandaşlık başvurusu</option>
+      <option>Çalışma izni</option>
+      <option>Üniversite / Eğitim</option>
+      <option>Diğer</option>
+    </select>
+
+    <button type="button" class="ozde-arac-buton" id="ozde-gonder">
+      WHATSAPP'TAN BİLGİ AL
+    </button>
+  </div>
+</section>
+
+<!-- ÖZDE TERCÜME BELGE REHBERİ -->
+<section id="ozde-belge-rehberi">
+  <h2>ÖZDE TERCÜME BELGE REHBERİ</h2>
+  <p style="text-align:center;">
+    Resmî işlemlerinizde ihtiyaç duyabileceğiniz belgeler hakkında bilgi alın.
+  </p>
+
+  <div class="ozde-rehber-kartlar">
+
+    <div class="ozde-rehber-kart">
+      <h3>Evlilik İşlemleri</h3>
+      <p>Doğum belgesi, bekârlık belgesi, pasaport ve gerekli tercüme işlemleri hakkında bilgi alın.</p>
+    </div>
+
+    <div class="ozde-rehber-kart">
+      <h3>Türk Vatandaşlığı</h3>
+      <p>Başvuru sürecinde gerekebilecek kimlik, medeni hâl ve diğer resmî belgelerin tercümesi.</p>
+    </div>
+
+    <div class="ozde-rehber-kart">
+      <h3>Çalışma İzni</h3>
+      <p>Yabancı çalışanların başvuru sürecinde ihtiyaç duyabileceği belgeler ve tercüme işlemleri.</p>
+    </div>
+
+    <div class="ozde-rehber-kart">
+      <h3>Üniversite ve Denklik</h3>
+      <p>Diploma, transkript ve eğitim belgelerinin tercümesi hakkında bilgi alın.</p>
+    </div>
+
+    <div class="ozde-rehber-kart">
+      <h3>Yurt Dışı İşlemleri</h3>
+      <p>Yurt dışında kullanılacak resmî evrakların tercüme ve tasdik süreçleri.</p>
+    </div>
+
+    <div class="ozde-rehber-kart">
+      <h3>Noter Tasdik İşlemleri</h3>
+      <p>Noter onayı gerektiren tercüme belgeleri hakkında bilgi alın.</p>
+    </div>
+
+  </div>
+</section>
   <script src="hareketli-reklam.js"></script>
+  <script src="belge-rehberi.js"></script>
 </body>
 </html>
