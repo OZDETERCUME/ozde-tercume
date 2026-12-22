@@ -1309,3 +1309,14 @@ html[lang="ar"] .hero .primary-button {
    <i class="fas fa-file-invoice-dollar"></i>
    Teklif Al
 </a>
+.teklif-al-buton {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  background: #79512f !important;
+  color: #ffffff !important;
+  position: fixed !important;
+  right: 20px !important;
+  bottom: 95px !important;
+  z-index: 999999 !important;
+}
