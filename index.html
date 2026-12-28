@@ -69,6 +69,132 @@
 </head>
 <script src="kampanya.js"></script>
 <body>
+<!-- OZDE TERCUME - 2027 SIGORTA FIYAT GUNCELLEME REKLAMI -->
+<style>
+#ozde-2027-ad {
+  max-width: 1100px;
+  margin: 25px auto;
+  padding: 25px 18px;
+  border-radius: 14px;
+  background: linear-gradient(135deg,#70452f,#a66b40);
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,.14);
+  font-family: inherit;
+  animation: ozdeFade 1s ease;
+}
+#ozde-2027-ad .ozde-badge {
+  display: inline-block;
+  background: #fff;
+  color: #874b2d;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 14px;
+  animation: ozdePulse 1.5s infinite;
+}
+#ozde-2027-ad h2 {
+  color: #fff;
+  font-size: 27px;
+  margin: 17px 0 8px;
+  font-weight: 800;
+}
+#ozde-2027-ad .ozde-subtitle {
+  color: #ffe1bd;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+#ozde-2027-ad .ozde-services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+#ozde-2027-ad .ozde-services span {
+  background: rgba(255,255,255,.13);
+  border: 1px solid rgba(255,255,255,.3);
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+#ozde-2027-ad .ozde-slogan {
+  font-size: 21px;
+  font-weight: 800;
+  color: #ffe0b8;
+  margin: 20px 0;
+}
+#ozde-2027-ad .ozde-contact {
+  display: inline-block;
+  background: #fff;
+  color: #75472f;
+  padding: 13px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 800;
+  transition: .3s;
+}
+#ozde-2027-ad .ozde-contact:hover {
+  background: #f5dfca;
+  transform: translateY(-2px);
+}
+@keyframes ozdePulse {
+  50% { transform: scale(1.05); }
+}
+@keyframes ozdeFade {
+  from {opacity:0; transform:translateY(12px);}
+  to {opacity:1; transform:translateY(0);}
+}
+@media(max-width:600px) {
+  #ozde-2027-ad { margin: 15px 10px; padding: 22px 13px; }
+  #ozde-2027-ad h2 { font-size: 22px; }
+  #ozde-2027-ad .ozde-subtitle { font-size: 16px; }
+  #ozde-2027-ad .ozde-slogan { font-size: 18px; }
+}
+</style>
+
+<div id="ozde-2027-ad">
+  <div class="ozde-badge">SON 3 GÜN!</div>
+
+  <h2>POLİÇENİZİ YENİLEMEK İÇİN SON FIRSAT!</h2>
+
+  <div class="ozde-subtitle">
+    2027'DE SİGORTA FİYATLARI GÜNCELLENİYOR
+  </div>
+
+  <div class="ozde-services">
+    <span>Yabancı Sağlık Sigortası (YSS)</span>
+    <span>Deprem Sigortası (DASK)</span>
+    <span>Zorunlu Trafik Sigortası</span>
+    <span>Kasko Sigortası</span>
+  </div>
+
+  <div class="ozde-slogan">
+    2026 FİYATLARINI KAÇIRMAYIN!
+  </div>
+
+  <a class="ozde-contact"
+     href="https://wa.me/905307759877?text=Merhaba%2C%20sigorta%20poli%C3%A7eleri%20hakk%C4%B1nda%20fiyat%20teklifi%20almak%20istiyorum."
+     target="_blank" rel="noopener">
+    FİYAT TEKLİFİ AL
+  </a>
+</div>
+
+<script>
+(function(){
+  var reklam = document.getElementById('ozde-2027-ad');
+  if (!reklam) return;
+
+  var bitis = new Date('2027-01-01T00:00:00+03:00');
+
+  if (new Date() >= bitis) {
+    reklam.style.display = 'none';
+  }
+})();
+</script>
+<!-- OZDE TERCUME REKLAM SONU -->
 <section id="ozde-yilsonu-kampanya">
   <div class="ozde-kampanya-etiket">ÖZDE TERCÜME • YIL SONU FIRSATI</div>
   <h2>2026'YA VEDA, %30 İNDİRİMLE!</h2>
